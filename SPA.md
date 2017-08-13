@@ -1,0 +1,1 @@
+https://developers.supportbee.com/singlepageapp/
